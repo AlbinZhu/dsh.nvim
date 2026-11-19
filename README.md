@@ -9,6 +9,8 @@ coding agent without leaving Neovim.
 
 **English** · [简体中文](./README.zh-CN.md)
 
+[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) · A plugin built for the dsh-TUI ecosystem
+
 <!-- markdownlint-disable MD033 -->
 <p align="center">
   <img src="doc/screenshot.jpg" width="100%"

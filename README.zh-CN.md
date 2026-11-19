@@ -9,6 +9,8 @@
 
 [**English**](./README.md) · 简体中文
 
+[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) · 一个为 dsh-TUI 生态打造的插件
+
 <!-- markdownlint-disable MD033 -->
 <p align="center">
   <img src="doc/screenshot.jpg" width="100%"
